@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796241029528,
+      "tag": "0000_create_crop_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796241095235,
+      "tag": "0001_create_farmer_profiles",
+      "breakpoints": true
+    }
+  ]
+}
